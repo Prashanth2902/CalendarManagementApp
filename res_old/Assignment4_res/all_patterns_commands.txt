@@ -1,0 +1,14 @@
+create event "Team Meeting" from 2025-05-05T10:00 to 2025-05-05T11:00
+create event "CS101 Lecture" from 2025-05-06T14:00 to 2025-05-06T15:30 repeats TR for 15 times
+create event "Daily Standup" from 2025-05-07T09:00 to 2025-05-07T09:15 repeats MWF until 2025-06-30
+create event "Christmas" on 2025-12-25
+create event "Payday" on 2025-05-15 repeats F for 12 times
+create event "Weekend Reading" on 2025-05-03 repeats SU until 2025-12-31
+edit event status "Team Meeting" from 2025-05-05T10:00 to 2025-05-05T11:00 with tentative
+edit events location "Daily Standup" from 2025-05-19T09:00 with Room 302
+edit series description "CS101 Lecture" from 2025-05-06T14:00 with Advanced Programming Topics
+print events on 2025-05-06
+print events from 2025-05-01T00:00 to 2025-05-31T23:59
+show status on 2025-05-05T14:30
+export cal my_calendar.csv
+exit

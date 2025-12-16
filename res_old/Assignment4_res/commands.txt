@@ -1,0 +1,42 @@
+create event "Team Meeting" from 2025-04-08T14:00 to 2025-04-08T15:30
+create event "Project Kickoff" from 2025-04-10T10:00 to 2025-04-10T12:00
+create event "CS101 Lecture" from 2025-04-01T10:00 to 2025-04-01T11:30 repeats TR for 8 times
+create event "Gym Session" from 2025-04-07T06:00 to 2025-04-07T07:00 repeats MWF for 8 times
+create event "Weekly Standup" from 2025-04-07T09:00 to 2025-04-07T09:30 repeats M until 2025-04-28
+create event "Lunch with Client" from 2025-04-14T12:00 to 2025-04-14T13:30
+create event "Doctor Appointment" from 2025-04-21T14:00 to 2025-04-21T15:00
+create event "Earth Day" on 2025-04-22
+create event "Birthday Party" from 2025-04-26T18:00 to 2025-04-26T21:00
+create event "Code Review" from 2025-04-02T15:00 to 2025-04-02T16:00 repeats WF for 4 times
+create event Dentist from 2025-04-23T10:00 to 2025-04-23T11:00
+create event "Team Lunch" from 2025-04-18T12:00 to 2025-04-18T13:00
+create event "Workshop: AI Ethics" from 2025-04-15T13:00 to 2025-04-15T17:00
+create event "Conference Call" from 2025-04-29T11:00 to 2025-04-29T12:00
+create event "Sprint Planning" from 2025-04-03T10:00 to 2025-04-03T11:30
+create event "Training Day" on 2025-04-05 repeats S for 3 times
+create event "Office Closed" on 2025-04-12 repeats SU until 2025-04-13
+edit event subject "Team Meeting" from 2025-04-08T14:00 to 2025-04-08T15:30 with QuarterlyReview
+edit event start "Lunch with Client" from 2025-04-14T12:00 to 2025-04-14T13:30 with 2025-04-14T12:30
+edit event end "Lunch with Client" from 2025-04-14T12:30 to 2025-04-14T13:30 with 2025-04-14T14:00
+edit event location "Sprint Planning" from 2025-04-03T10:00 to 2025-04-03T11:30 with ConferenceRoomA
+edit event description "Birthday Party" from 2025-04-26T18:00 to 2025-04-26T21:00 with Surprise30thbirthday
+edit event status "Doctor Appointment" from 2025-04-21T14:00 to 2025-04-21T15:00 with private
+edit events location "CS101 Lecture" from 2025-04-01T10:00 with RoomB301
+edit events subject "Code Review" from 2025-04-09T15:00 with SecurityCodeReview
+edit events description "Gym Session" from 2025-04-16T06:00 with Cardioworkout
+edit events status "Weekly Standup" from 2025-04-21T09:00 with private
+edit series location "Gym Session" from 2025-04-07T06:00 with DowntownGym
+edit series subject "Workshop: AI Ethics" from 2025-04-15T13:00 with AIEthicsWorkshop
+edit series description Dentist from 2025-04-23T10:00 with Routinecheckup
+edit series status "Conference Call" from 2025-04-29T11:00 with public
+show status on 2025-04-08T14:30
+show status on 2025-04-08T16:00
+show status on 2025-04-22T12:00
+show status on 2025-04-05T10:00
+print events on 2025-04-08
+print events on 2025-04-01
+print events on 2025-04-22
+print events from 2025-04-01T00:00 to 2025-04-15T23:59
+print events from 2025-04-16T00:00 to 2025-04-30T23:59
+export cal testing\april2025_calendar.csv
+exit

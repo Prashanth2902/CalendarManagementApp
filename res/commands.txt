@@ -1,0 +1,23 @@
+create calendar --name WorkCalendar_Jan2025 --timezone America/New_York
+create calendar --name PersonalCalendar_Jan2025 --timezone America/Los_Angeles
+edit calendar --name PersonalCalendar_Jan2025 --property timezone America/Denver
+edit calendar --name PersonalCalendar_Jan2025 --property timezone America/Los_Angeles
+use calendar --name WorkCalendar_Jan2025
+create event "Team Meeting" from 2025-01-08T14:00 to 2025-01-08T15:30
+create event "Project Review" from 2025-01-10T10:00 to 2025-01-10T12:00
+create event "Daily Standup" from 2025-01-06T09:00 to 2025-01-06T09:30 repeats MTWRF for 5 times
+create event "Lunch Break" on 2025-01-08
+print events from 2025-01-01T00:00 to 2025-01-31T23:59
+export cal work_calendar_jan2025.ics
+use calendar --name PersonalCalendar_Jan2025
+create event "Gym" from 2025-01-08T18:00 to 2025-01-08T19:00
+create event "Doctor Appointment" from 2025-01-15T14:00 to 2025-01-15T15:00
+print events from 2025-01-01T00:00 to 2025-01-31T23:59
+use calendar --name WorkCalendar_Jan2025
+copy event "Team Meeting" on 2025-01-08T14:00 --target PersonalCalendar_Jan2025 to 2025-01-22T14:00
+copy events on 2025-01-10 --target PersonalCalendar_Jan2025 to 2025-01-24
+copy events between 2025-01-06 and 2025-01-12 --target PersonalCalendar_Jan2025 to 2025-01-20
+use calendar --name PersonalCalendar_Jan2025
+print events from 2025-01-01T00:00 to 2025-01-31T23:59
+export cal personal_calendar_jan2025.ics
+exit

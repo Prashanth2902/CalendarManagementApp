@@ -1,0 +1,56 @@
+create event from 2025-04-08T14:00 to 2025-04-08T15:30
+create event "Meeting" from 2025-04-08T14:00
+create event "Meeting" from 14:00 to 15:00
+create event "Task" from 2025-04-32T10:00 to 2025-04-32T11:00
+create event "Work" from 2025-13-01T10:00 to 2025-13-01T11:00
+create event "Standup" from 2025-04-08T15:00 to 2025-04-08T14:00
+create event "Lunch" on invalid-date
+create event "Training" from 2025-04-08T10:00 to 2025-04-08T11:00 repeats XYZ for 5 times
+create event "Conference" from 2025-04-08T09:00 to 2025-04-09T10:00 repeats M for 5 times
+create event on 2025-04-08
+create "Meeting"
+invalid command here
+print events
+print events on
+print events from 2025-04-08
+print events from 2025-04-08T10:00 to
+show status
+show status 2025-04-08T14:00
+show status on 2025-04-08
+edit event location from 2025-04-08T14:00 to 2025-04-08T15:00 with RoomA
+edit event subject "NonExistent" from 2025-04-08T14:00 to 2025-04-08T15:00 with Updated
+edit event wrongproperty "Meeting" from 2025-04-08T14:00 to 2025-04-08T15:00 with Value
+edit event status "Meeting" from 2025-04-08T14:00 to 2025-04-08T15:00 with invalidstatus
+edit events "Meeting" from 2025-04-08T14:00 with Updated
+edit events location from 2025-04-08T14:00 with RoomB
+edit series "Meeting" from 2025-04-08T14:00 with Updated
+edit series location from 2025-04-08T14:00 with RoomC
+export wrongformat file.txt
+export calendar.csv
+export
+export cal
+export cal file.pdf
+create calendar --name WorkCal
+create calendar --timezone America/New_York
+create calendar --name WorkCal --timezone InvalidTimezone
+create calendar --name WorkCal --timezone America/New_York
+edit calendar --name NonExistent --property name NewName
+edit calendar --name WorkCal --property invalidproperty Value
+edit calendar --property name NewName
+edit calendar --name WorkCal --property timezone Invalid/Timezone
+edit calendar --name WorkCal --property name
+use calendar
+use calendar --name
+use calendar --name NonExistentCalendar
+copy event "Meeting" on 2025-04-08T14:00 --target TargetCal to 2025-05-08T14:00
+copy event "Meeting" --target TargetCal to 2025-05-08T14:00
+copy event "Meeting" on 2025-04-08T14:00 to 2025-05-08T14:00
+copy event on 2025-04-08T14:00 --target TargetCal to 2025-05-08T14:00
+copy events on --target TargetCal to 2025-05-08
+copy events on 2025-04-08 --target to 2025-05-08
+copy events on 2025-04-08 to 2025-05-08
+copy events between 2025-04-08 and 2025-04-15 --target TargetCal
+copy events between 2025-04-08 and 2025-04-15 to 2025-05-01
+copy events between 2025-04-15 and 2025-04-08 --target TargetCal to 2025-05-01
+copy events between and 2025-04-15 --target TargetCal to 2025-05-01
+create event "Duplicate" from 2025-04-08T14:00 to 2025-04-08T15:30

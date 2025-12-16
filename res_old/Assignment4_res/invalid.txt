@@ -1,0 +1,41 @@
+create event from 2025-04-08T14:00 to 2025-04-08T15:30
+create event "Meeting" from 2025-04-08T14:00
+create event "Meeting" from 14:00 to 15:00
+create event "Project" from 2025-04-08 to 2025-04-09
+create event "Task" from 2025-04-32T10:00 to 2025-04-32T11:00
+create event "Work" from 2025-13-01T10:00 to 2025-13-01T11:00
+create event "Call" from 2025-04-08T25:00 to 2025-04-08T26:00
+create event "Standup" from 2025-04-08T15:00 to 2025-04-08T14:00
+create event "Lunch" on invalid-date
+create event "Training" from 2025-04-08T10:00 to 2025-04-08T11:00 repeats XYZ for 5 times
+create event "Workshop" from 2025-04-08T10:00 to 2025-04-08T11:00 repeats M for times
+create event "Seminar" from 2025-04-08T10:00 to 2025-04-08T11:00 repeats M for -5 times
+create event "Review" from 2025-04-08T10:00 to 2025-04-08T11:00 repeats M until 2025-04-07
+create event "Conference" from 2025-04-08T09:00 to 2025-04-09T10:00 repeats M for 5 times
+create event on 2025-04-08
+create "Meeting"
+invalid command here
+print events
+print events on
+print events from 2025-04-08
+print events from 2025-04-08T10:00 to
+show status
+show status 2025-04-08T14:00
+show status on 2025-04-08
+edit event "Meeting" from 2025-04-08T14:00 to 2025-04-08T15:00 with "NewMeeting"
+edit event location from 2025-04-08T14:00 to 2025-04-08T15:00 with RoomA
+edit event subject "NonExistent" from 2025-04-08T14:00 to 2025-04-08T15:00 with "Updated"
+edit event wrongproperty "Meeting" from 2025-04-08T14:00 to 2025-04-08T15:00 with "Value"
+edit event status "Meeting" from 2025-04-08T14:00 to 2025-04-08T15:00 with invalid
+edit event start "Meeting" from 2025-04-08T14:00 to 2025-04-08T15:00 with invalid-time
+edit events "Meeting" from 2025-04-08T14:00 with "Updated"
+edit events location from 2025-04-08T14:00 with RoomB
+edit series "Meeting" from 2025-04-08T14:00 with "Updated"
+edit series location from 2025-04-08T14:00 with RoomC
+export wrongformat file.txt
+export calendar.csv
+export
+export cal
+create event "Team Meeting" from 2025-04-08T14:00 to 2025-04-08T15:30
+create event "Team Meeting" from 2025-04-08T14:00 to 2025-04-08T15:30
+exit

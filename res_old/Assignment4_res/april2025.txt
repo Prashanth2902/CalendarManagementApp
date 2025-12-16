@@ -1,0 +1,168 @@
+Calendar Application Started.
+Type 'exit' to quit.
+
+> create event "Team Meeting" from 2025-04-08T14:00 to 2025-04-08T15:30
+Event created: Team Meeting
+
+> create event "Project Kickoff" from 2025-04-10T10:00 to 2025-04-10T12:00
+Event created: Project Kickoff
+
+> create event "CS101 Lecture" from 2025-04-01T10:00 to 2025-04-01T11:30 repeats TR for 8 times
+Event series created: CS101 Lecture (8 occurrences)
+
+> create event "Gym Session" from 2025-04-07T06:00 to 2025-04-07T07:00 repeats MWF for 8 times
+Event series created: Gym Session (8 occurrences)
+
+> create event "Weekly Standup" from 2025-04-07T09:00 to 2025-04-07T09:30 repeats M until 2025-04-28
+Event series created: Weekly Standup (until 2025-04-28)
+
+> create event "Lunch with Client" from 2025-04-14T12:00 to 2025-04-14T13:30
+Event created: Lunch with Client
+
+> create event "Doctor Appointment" from 2025-04-21T14:00 to 2025-04-21T15:00
+Event created: Doctor Appointment
+
+> create event "Earth Day" on 2025-04-22
+All-day event created: Earth Day
+
+> create event "Birthday Party" from 2025-04-26T18:00 to 2025-04-26T21:00
+Event created: Birthday Party
+
+> create event "Code Review" from 2025-04-02T15:00 to 2025-04-02T16:00 repeats WF for 4 times
+Event series created: Code Review (4 occurrences)
+
+> create event Dentist from 2025-04-23T10:00 to 2025-04-23T11:00
+Event created: Dentist
+
+> create event "Team Lunch" from 2025-04-18T12:00 to 2025-04-18T13:00
+Event created: Team Lunch
+
+> create event "Workshop: AI Ethics" from 2025-04-15T13:00 to 2025-04-15T17:00
+Event created: Workshop: AI Ethics
+
+> create event "Conference Call" from 2025-04-29T11:00 to 2025-04-29T12:00
+Event created: Conference Call
+
+> create event "Sprint Planning" from 2025-04-03T10:00 to 2025-04-03T11:30
+Event created: Sprint Planning
+
+> create event "Training Day" on 2025-04-05 repeats S for 3 times
+Event series created: Training Day (3 occurrences)
+
+> create event "Office Closed" on 2025-04-12 repeats SU until 2025-04-13
+Event series created: Office Closed (until 2025-04-13)
+
+> edit event subject "Team Meeting" from 2025-04-08T14:00 to 2025-04-08T15:30 with QuarterlyReview
+Event edited successfully.
+
+> edit event start "Lunch with Client" from 2025-04-14T12:00 to 2025-04-14T13:30 with 2025-04-14T12:30
+Event edited successfully.
+
+> edit event end "Lunch with Client" from 2025-04-14T12:30 to 2025-04-14T13:30 with 2025-04-14T14:00
+Event edited successfully.
+
+> edit event location "Sprint Planning" from 2025-04-03T10:00 to 2025-04-03T11:30 with ConferenceRoomA
+Event edited successfully.
+
+> edit event description "Birthday Party" from 2025-04-26T18:00 to 2025-04-26T21:00 with Surprise30thbirthday
+Event edited successfully.
+
+> edit event status "Doctor Appointment" from 2025-04-21T14:00 to 2025-04-21T15:00 with private
+Event edited successfully.
+
+> edit events location "CS101 Lecture" from 2025-04-01T10:00 with RoomB301
+Events edited successfully.
+
+> edit events subject "Code Review" from 2025-04-09T15:00 with SecurityCodeReview
+Events edited successfully.
+
+> edit events description "Gym Session" from 2025-04-16T06:00 with Cardioworkout
+Events edited successfully.
+
+> edit events status "Weekly Standup" from 2025-04-21T09:00 with private
+Events edited successfully.
+
+> edit series location "Gym Session" from 2025-04-07T06:00 with DowntownGym
+Series edited successfully.
+
+> edit series subject "Workshop: AI Ethics" from 2025-04-15T13:00 with AIEthicsWorkshop
+Series edited successfully.
+
+> edit series description Dentist from 2025-04-23T10:00 with Routinecheckup
+Series edited successfully.
+
+> edit series status "Conference Call" from 2025-04-29T11:00 with public
+Series edited successfully.
+
+> show status on 2025-04-08T14:30
+BUSY
+
+> show status on 2025-04-08T16:00
+AVAILABLE
+
+> show status on 2025-04-22T12:00
+BUSY
+
+> show status on 2025-04-05T10:00
+BUSY
+
+> print events on 2025-04-08
+- CS101 Lecture from 10:00 to 11:30 at RoomB301
+- QuarterlyReview from 14:00 to 15:30
+
+> print events on 2025-04-01
+- CS101 Lecture from 10:00 to 11:30 at RoomB301
+
+> print events on 2025-04-22
+- Earth Day from 08:00 to 17:00
+- CS101 Lecture from 10:00 to 11:30 at RoomB301
+
+> print events from 2025-04-01T00:00 to 2025-04-15T23:59
+- CS101 Lecture starting on 2025-04-01 at 10:00, ending on 2025-04-01 at 11:30 at RoomB301
+- Code Review starting on 2025-04-02 at 15:00, ending on 2025-04-02 at 16:00
+- CS101 Lecture starting on 2025-04-03 at 10:00, ending on 2025-04-03 at 11:30 at RoomB301
+- Sprint Planning starting on 2025-04-03 at 10:00, ending on 2025-04-03 at 11:30 at ConferenceRoomA
+- Code Review starting on 2025-04-04 at 15:00, ending on 2025-04-04 at 16:00
+- Training Day starting on 2025-04-05 at 08:00, ending on 2025-04-05 at 17:00
+- Gym Session starting on 2025-04-07 at 06:00, ending on 2025-04-07 at 07:00 at DowntownGym
+- Weekly Standup starting on 2025-04-07 at 09:00, ending on 2025-04-07 at 09:30
+- CS101 Lecture starting on 2025-04-08 at 10:00, ending on 2025-04-08 at 11:30 at RoomB301
+- QuarterlyReview starting on 2025-04-08 at 14:00, ending on 2025-04-08 at 15:30
+- Gym Session starting on 2025-04-09 at 06:00, ending on 2025-04-09 at 07:00 at DowntownGym
+- SecurityCodeReview starting on 2025-04-09 at 15:00, ending on 2025-04-09 at 16:00
+- CS101 Lecture starting on 2025-04-10 at 10:00, ending on 2025-04-10 at 11:30 at RoomB301
+- Project Kickoff starting on 2025-04-10 at 10:00, ending on 2025-04-10 at 12:00
+- Gym Session starting on 2025-04-11 at 06:00, ending on 2025-04-11 at 07:00 at DowntownGym
+- SecurityCodeReview starting on 2025-04-11 at 15:00, ending on 2025-04-11 at 16:00
+- Office Closed starting on 2025-04-12 at 08:00, ending on 2025-04-12 at 17:00
+- Training Day starting on 2025-04-12 at 08:00, ending on 2025-04-12 at 17:00
+- Office Closed starting on 2025-04-13 at 08:00, ending on 2025-04-13 at 17:00
+- Gym Session starting on 2025-04-14 at 06:00, ending on 2025-04-14 at 07:00 at DowntownGym
+- Weekly Standup starting on 2025-04-14 at 09:00, ending on 2025-04-14 at 09:30
+- Lunch with Client starting on 2025-04-14 at 12:30, ending on 2025-04-14 at 14:00
+- CS101 Lecture starting on 2025-04-15 at 10:00, ending on 2025-04-15 at 11:30 at RoomB301
+- AIEthicsWorkshop starting on 2025-04-15 at 13:00, ending on 2025-04-15 at 17:00
+
+> print events from 2025-04-16T00:00 to 2025-04-30T23:59
+- Gym Session starting on 2025-04-16 at 06:00, ending on 2025-04-16 at 07:00 at DowntownGym
+- CS101 Lecture starting on 2025-04-17 at 10:00, ending on 2025-04-17 at 11:30 at RoomB301
+- Gym Session starting on 2025-04-18 at 06:00, ending on 2025-04-18 at 07:00 at DowntownGym
+- Team Lunch starting on 2025-04-18 at 12:00, ending on 2025-04-18 at 13:00
+- Training Day starting on 2025-04-19 at 08:00, ending on 2025-04-19 at 17:00
+- Gym Session starting on 2025-04-21 at 06:00, ending on 2025-04-21 at 07:00 at DowntownGym
+- Weekly Standup starting on 2025-04-21 at 09:00, ending on 2025-04-21 at 09:30
+- Doctor Appointment starting on 2025-04-21 at 14:00, ending on 2025-04-21 at 15:00
+- Earth Day starting on 2025-04-22 at 08:00, ending on 2025-04-22 at 17:00
+- CS101 Lecture starting on 2025-04-22 at 10:00, ending on 2025-04-22 at 11:30 at RoomB301
+- Gym Session starting on 2025-04-23 at 06:00, ending on 2025-04-23 at 07:00 at DowntownGym
+- Dentist starting on 2025-04-23 at 10:00, ending on 2025-04-23 at 11:00
+- CS101 Lecture starting on 2025-04-24 at 10:00, ending on 2025-04-24 at 11:30 at RoomB301
+- Birthday Party starting on 2025-04-26 at 18:00, ending on 2025-04-26 at 21:00
+- Weekly Standup starting on 2025-04-28 at 09:00, ending on 2025-04-28 at 09:30
+- Conference Call starting on 2025-04-29 at 11:00, ending on 2025-04-29 at 12:00
+
+> export cal april2025_calendar.csv
+Calendar exported to: C:\Users\ADMIN\Documents\GitHub\f25-hw4-calendar-1-group-Dynamic-Programmers\april2025_calendar.csv
+
+> exit
+Exiting.
